@@ -781,8 +781,11 @@
         <button type="button" class="reset-btn" id="resetFilters">Reset Search &amp; Filters</button>
       </div>
     </main>
+<script>
+  const AUTO_SYNC_SCRIPT_URL = "YOUR_SCRIPT_URL_HERE";
+</script>
 
-    <footer>
+ https://script.google.com/macros/s/AKfycbyOG7B_xIsrTwqvQK8YpSzd1y96l_i_B5AtWy_xBBiU0GRcwpkT-1ZAVu-n_CPB5Hcd/exec   <footer>
       <span>Personal Study Notes Repository</span>
       <span>Hosted on GitHub Pages</span>
     </footer>
